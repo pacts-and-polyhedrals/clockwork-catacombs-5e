@@ -1,0 +1,63 @@
+{
+  "id": "clockwork-catacombs-5e",
+  "title": "Amazing Mazes AM-002: The Clockwork Catacombs (5e)",
+  "description": "<p>The third Amazing Mazes adventure and its first Silver contract, for D&amp;D 5e characters of level 5. The catacombs lay themselves as doors open; the Rotary Gear Chamber turns and the Shuttle Workshop slides on the Request Dial with tokens riding them, and every room whispers the GM a card with its read-aloud text, checks and a link to its journal. Keystones, repairs, relays and the three endings are tracked on the Catacombs Panel. Creatures and traps appear with their rooms (floor traps as Trap Forge tiles when Trap Forge is active), and hostile creatures can run themselves for solo play, keeping off the Service Line as the book says. Includes the whole book as journals, the player handouts and token art for every creature and person.</p>",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Asmo, Pacts & Polyhedrals (Ben Vale)",
+      "url": "https://www.patreon.com/pactsandpolyhedrals"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.364"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "4.0.0"
+        }
+      }
+    ],
+    "recommends": [
+      {
+        "id": "pp-trap-forge",
+        "type": "module",
+        "reason": "Lays the catacombs' floor traps as hidden Trap Forge tiles that trigger themselves."
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/module.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "socket": true,
+  "url": "https://github.com/pacts-and-polyhedrals/clockwork-catacombs-5e",
+  "manifest": "https://github.com/pacts-and-polyhedrals/clockwork-catacombs-5e/releases/latest/download/module.json",
+  "download": "https://github.com/pacts-and-polyhedrals/clockwork-catacombs-5e/releases/download/v1.0.0/clockwork-catacombs-5e.zip",
+  "readme": "https://github.com/pacts-and-polyhedrals/clockwork-catacombs-5e/blob/main/README.md",
+  "changelog": "https://github.com/pacts-and-polyhedrals/clockwork-catacombs-5e/blob/main/CHANGELOG.md",
+  "license": "LICENSE",
+  "media": [
+    {
+      "type": "cover",
+      "url": "modules/clockwork-catacombs-5e/assets/maps/cover.webp"
+    }
+  ],
+  "flags": {
+    "canUpload": false
+  }
+}

@@ -1,0 +1,42 @@
+{
+ "rooms": {
+  "R01": "JournalEntry.d8CGCXhvJzg8wfmv",
+  "R02": "JournalEntry.DNXurryXfHqCrwiA",
+  "R03": "JournalEntry.u1Tdq70Ce4uUFcPm",
+  "R04": "JournalEntry.Lm8mYagA50LxS4YA",
+  "R05": "JournalEntry.FGXiDBXq7yp5HcLl",
+  "R06": "JournalEntry.pSGxSDjMt77mr7Qo",
+  "R07": "JournalEntry.2J7V1BkmOnY8UIDU",
+  "R08": "JournalEntry.7QmEJq5qY9eHG47b",
+  "R09": "JournalEntry.ZpTcWLgRaiPOiQre",
+  "R10": "JournalEntry.pTTbNNWdBgQpQCvu",
+  "R11": "JournalEntry.JO75dvd4QW3db8GI",
+  "R12": "JournalEntry.IBTJSRXDNXVPnZhm",
+  "R13": "JournalEntry.v256106SPznx2hql",
+  "R14": "JournalEntry.IQO4nVBPHw8Fc4Kb",
+  "R15": "JournalEntry.S6xV34F3PN6f90C0",
+  "R16": "JournalEntry.LBuan5i81mXvtZFB",
+  "R17": "JournalEntry.E2tKDTeXC60FvCGT",
+  "R18": "JournalEntry.w61NUtHCMxk5wvhS",
+  "R19": "JournalEntry.3DsvXTXo9uxCQ8uf",
+  "R20": "JournalEntry.6HGpNjEE73FtLF2Y",
+  "P01": "JournalEntry.F61amCDJTNReW6GP.JournalEntryPage.KM7lx2v6yl9nsHrr",
+  "P02": "JournalEntry.F61amCDJTNReW6GP.JournalEntryPage.Ps0uEef4uLEKyovC",
+  "P05": "JournalEntry.F61amCDJTNReW6GP.JournalEntryPage.9kANuuEWwlKYX0X3",
+  "P06": "JournalEntry.F61amCDJTNReW6GP.JournalEntryPage.9iBI21EpGLFn2cky",
+  "P09": "JournalEntry.F61amCDJTNReW6GP.JournalEntryPage.9YeXSZMS26cF6xgi",
+  "P11": "JournalEntry.F61amCDJTNReW6GP.JournalEntryPage.7xgn7FLGs1uc8Shd",
+  "P12": "JournalEntry.F61amCDJTNReW6GP.JournalEntryPage.jFSak5KldAfnlNnO",
+  "P14": "JournalEntry.F61amCDJTNReW6GP.JournalEntryPage.iOV0I3ebLDDqXdQE",
+  "P15": "JournalEntry.F61amCDJTNReW6GP.JournalEntryPage.wPyJWbWWBOMEVJkF"
+ },
+ "handouts": {
+  "commission": "JournalEntry.RTl1wPUxx3JY0DP2.JournalEntryPage.g2CP2GHmJkYRj2BA",
+  "service": "JournalEntry.RTl1wPUxx3JY0DP2.JournalEntryPage.iBPvwhMbBJZorrWr",
+  "tickets": "JournalEntry.RTl1wPUxx3JY0DP2.JournalEntryPage.KgeOKrxKs3FM8HC3",
+  "tamsin": "JournalEntry.RTl1wPUxx3JY0DP2.JournalEntryPage.FRu9MNPvR9QLE8uA",
+  "strips": "JournalEntry.RTl1wPUxx3JY0DP2.JournalEntryPage.wjXHUiTueYzK253D",
+  "docket": "JournalEntry.RTl1wPUxx3JY0DP2.JournalEntryPage.IBl9zPb6pbsOynxF",
+  "report": "JournalEntry.RTl1wPUxx3JY0DP2.JournalEntryPage.IRd1gBs4BvH1wHFD"
+ }
+}
